@@ -65,17 +65,22 @@ function parseJournal(data) {
       if(primary.length>1)jobs.push(...primary.slice(1).map(p=>({title:p.label.replace(company+' · ',''),url:p.url})));
       if(/Engineer and .+ Engineer$/.test(jobs[0].title))
         jobs=jobs[0].title.split(' and ').map(title=>({title,url:primary[0].url}));
-      const jobID=plain(listing)||plain(body).match(/\b(?:[A-Z]{1,7}\d{5,}|[A-Z]{2,8}-[A-Z]{2,6}-[A-Z]{2,6}|[A-Z]{2,4}\d[A-Z0-9]{4,}|\d{6,})\b/)?.[0]||primary[0]?.url.match(/\/jobs\/(?:view\/)?(\d{6,})/)?.[1]||'';
+      const commonId=plain(listing)||plain(body).match(/\b(?:[A-Z]{1,7}\d{5,}|[A-Z]{2,8}-[A-Z]{2,6}-[A-Z]{2,6}|[A-Z]{2,4}\d[A-Z0-9]{4,}|\d{6,})\b/)?.[0]||primary[0]?.url.match(/\/jobs\/(?:view\/)?(\d{6,})/)?.[1]||'';
       const deadline=plain(body+' '+next.join(' ')).match(/(?:apply by|submit by|deadline(?: is| of)?|due by|due)\s*[:–]?\s*(\d+ [a-z]{3,9}(?: 20\d\d)?)/i)?.[1];
       for(let j of jobs){
+        const ownId=j.url?.match(/\/jobs\/(?:view\/)?(\d{6,})/)?.[1];
+        const jobID=(jobs.length>1 && ownId)||commonId;
+        const specific=plain(location).split(/, | or /).find(city=>city && j.title.endsWith('('+city+')'));
+        const city=specific||plain(location);
         const status=sec.kind,desc=plain(body),live=status==='open';
         const stage=live?(/interview (?:scheduled|invitation)|invited to interview/i.test(desc)?'Interview':/assessment invited|invited to (?:an )?assessment/i.test(desc)?'Assessment':'Submitted'):
           status==='closed'?(/declin|not selected|reject/i.test(desc)?'Declined':'Closed'):
           status==='hold'?'On hold':/HR auto-reply/i.test(desc)?'Auto-reply':/acknowledged receipt/i.test(desc)?'Acknowledged':'Awaiting reply';
         const key=[company,j.title,jobID||j.url].join('::');
-        const row={...j,...dates,status,stage,company,key,location:plain(location),jobID,body,next:next.join(' '),source:opening,idx:rows.length,
+        const row={...j,...dates,status,stage,company,key,location:city,jobID,body,next:next.join(' '),source:opening,idx:rows.length,
           joint:jobs.length>1,deadline:deadline?dateParts(deadline,year):null};
-        row.keywords=plain([opening,jobID,body,row.next,stage,row.date].join(' ')).toLowerCase();
+        const summary=jobs.length>1?plain(body).replace(/\b\d{8,}\b/g,''):body;
+        row.keywords=plain([company,j.title,city,jobID,summary,row.next,stage,row.date].join(' ')).toLowerCase();
         rows.push(row);
         if(row.deadline && status!=='closed')deadlines.push(row);
       }
