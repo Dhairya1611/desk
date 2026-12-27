@@ -1,0 +1,571 @@
+{
+  "version": 1,
+  "updated": "27 Dec 2026 · 2:09 AM IST",
+  "roles": [
+    {
+      "company": "SpaceX",
+      "title": "Forward Deployed Engineer, India",
+      "location": "New Delhi",
+      "date": "24 Dec 2026",
+      "status": "open",
+      "stage": "Submitted",
+      "ref": "8946145002",
+      "detail": "Application received on 24 Dec at 7:25 PM IST. Recruiting will contact shortlisted candidates. The listing calls for at least five years of experience. Hybrid work, salary and hours remain unverified. Await a decision.",
+      "independent": true
+    },
+    {
+      "company": "Microsoft",
+      "title": "Research Fellow, FoSSE",
+      "location": "Bengaluru",
+      "date": "31 Aug 2026",
+      "status": "open",
+      "stage": "Submitted",
+      "ref": "200049575",
+      "detail": "The candidate portal confirms submission. The position requires a separate recommendation from the writer. The portal does not establish whether that letter arrived. Review is rolling, with no fixed deadline listed.",
+      "action": "Check with the recommendation writer. If they already sent the letter, no repeat is needed. Otherwise, the writer must send it directly to the hiring team with the job ID.",
+      "independent": true
+    },
+    {
+      "company": "Microsoft",
+      "title": "Principal Forward Deployed Engineer – Software Engineer",
+      "location": "Tokyo",
+      "date": "31 Aug 2026",
+      "status": "closed",
+      "stage": "Declined",
+      "ref": "200045610",
+      "detail": "Microsoft declined the application on 25 Dec at 8 PM IST. The portal also shows the inactive decision. No further action.",
+      "independent": true
+    },
+    {
+      "company": "Microsoft",
+      "title": "Software Engineer",
+      "location": "Hyderabad",
+      "date": "31 Aug 2026",
+      "status": "closed",
+      "stage": "Declined",
+      "ref": "200047330",
+      "detail": "Microsoft declined the application on 25 Dec at 9:38 PM IST. The portal shows the inactive decision. No further action.",
+      "independent": true
+    },
+    {
+      "company": "Gartner",
+      "title": "Associate Forward Deployed Data Scientist",
+      "location": "Gurugram",
+      "date": "27 Dec 2026",
+      "status": "ask",
+      "stage": "Auto-reply",
+      "ref": "116937",
+      "detail": "Hybrid early-career role building and evaluating generative AI prototypes. An inquiry was sent about equivalent education, compensation and hours. An automated out-of-office response indicated leave until 1 Jan. No terms confirmed."
+    },
+    {
+      "company": "DHL IT Services",
+      "title": "Software Engineer (AI)",
+      "location": "Chennai",
+      "date": "27 Dec 2026",
+      "status": "ask",
+      "stage": "Awaiting reply",
+      "ref": "395733",
+      "detail": "Hybrid engineering work with Python, generative AI and prompt engineering. Confirm early-career eligibility, pay and fixed hours.",
+      "listing": "4498962381"
+    },
+    {
+      "company": "Evalueserve",
+      "title": "Analyst-Gen AI (Gurugram)",
+      "location": "Gurugram",
+      "date": "27 Dec 2026",
+      "status": "ask",
+      "stage": "Awaiting reply",
+      "ref": "4497505456",
+      "detail": "Hybrid, full-time. The work includes Python, retrieval, tool use and evaluation. Confirm whether internship experience counts toward the one-year minimum. Review cloud deployment requirements.",
+      "listing": "4497505456",
+      "joint": true
+    },
+    {
+      "company": "Evalueserve",
+      "title": "Gen AI-Analyst (Bengaluru)",
+      "location": "Bengaluru",
+      "date": "27 Dec 2026",
+      "status": "ask",
+      "stage": "Awaiting reply",
+      "ref": "4495779900",
+      "detail": "Hybrid, full-time. The work includes Python, retrieval, evaluation and deployment. Confirm internship credit toward the one-year minimum and check cloud skills.",
+      "listing": "4495779900",
+      "joint": true
+    },
+    {
+      "company": "Eptura",
+      "title": "AI Agent Engineer",
+      "location": "Gurugram",
+      "date": "26 Dec 2026",
+      "status": "ask",
+      "stage": "Awaiting reply",
+      "ref": "4505164011",
+      "detail": "Hybrid, full-time. Microsoft 365, APIs, MCP and agent testing. The application asks about compensation, notice period, testing and permission controls. Verify any outstanding examples if eligible."
+    },
+    {
+      "company": "MP AI Labs",
+      "title": "Software Development Engineer",
+      "location": "Sri Ganganagar",
+      "date": "26 Dec 2026",
+      "status": "ask",
+      "stage": "Awaiting reply",
+      "ref": "",
+      "detail": "Hybrid full-time opportunity for candidates with 0–1 years of experience. The engineering work covers React and TypeScript. A separate internship is outside the search.",
+      "joint": true
+    },
+    {
+      "company": "MP AI Labs",
+      "title": "Agentic AI Engineer",
+      "location": "Sri Ganganagar",
+      "date": "26 Dec 2026",
+      "status": "ask",
+      "stage": "Awaiting reply",
+      "ref": "",
+      "detail": "Hybrid full-time opportunity for candidates with 0–1 years of experience. The role focuses on agents, language model workflows and tool use.",
+      "joint": true
+    },
+    {
+      "company": "Allianz Services",
+      "title": "Associate Business Consultant, AI Hyper Automation",
+      "location": "Pune",
+      "date": "26 Dec 2026",
+      "status": "ask",
+      "stage": "Awaiting reply",
+      "ref": "103607",
+      "detail": "Full-time hybrid position building AI agents and enterprise API integrations. Early-career eligibility and employment terms need confirmation."
+    },
+    {
+      "company": "YASH Technologies",
+      "title": "Trainee – AI",
+      "location": "Bengaluru",
+      "date": "26 Dec 2026",
+      "status": "ask",
+      "stage": "Awaiting reply",
+      "ref": "67493",
+      "detail": "Hybrid, full-time. The role covers AI agents, MCP, REST APIs, Python and SQL. The application route reached sign-in. Pay and fixed hours are pending."
+    },
+    {
+      "company": "Viridien",
+      "title": "Machine Learning Engineer, Agentic AI & Reinforcement Learning",
+      "location": "Airoli",
+      "date": "26 Dec 2026",
+      "status": "ask",
+      "stage": "Awaiting reply",
+      "ref": "JR101558",
+      "detail": "Hybrid. The employer accepts research, projects and internships. Manual application was available. Confirm pay and hours."
+    },
+    {
+      "company": "OptiSol Business Solutions",
+      "title": "Agentic AI & Data Engineer, L1 Associate Agent Engineer",
+      "location": "Chennai",
+      "date": "26 Dec 2026",
+      "status": "ask",
+      "stage": "Awaiting reply",
+      "ref": "4500817073",
+      "detail": "Hybrid full-time position for graduates and candidates with up to three years of experience. Verify L1 pay, schedule, data platform skills and AI development tools.",
+      "listing": "4500817073"
+    },
+    {
+      "company": "SixSense",
+      "title": "AI Engineer",
+      "location": "Bengaluru",
+      "date": "26 Dec 2026",
+      "status": "ask",
+      "stage": "Awaiting reply",
+      "ref": "8915762",
+      "detail": "Hybrid, 0–2 years, graduates welcome. The role includes Python and TensorFlow. The application form was available. Await compensation and schedule details."
+    },
+    {
+      "company": "Bain & Company",
+      "title": "Analyst, ENR (Full Stack Developer) CoE",
+      "location": "Gurugram",
+      "date": "26 Dec 2026",
+      "status": "ask",
+      "stage": "Awaiting reply",
+      "ref": "113206",
+      "detail": "Hybrid role for 0–2 years of experience with React, Python and REST APIs. The inquiry concerns the ENR team. Separate PEG roles have higher experience requirements."
+    },
+    {
+      "company": "Onit",
+      "title": "AI Engineer",
+      "location": "Pune",
+      "date": "26 Dec 2026",
+      "status": "ask",
+      "stage": "Awaiting reply",
+      "ref": "",
+      "detail": "Hybrid engineering work on agent workflows, language model tools and evaluation. Confirm eligibility, compensation and hours. The form also asks about salary and notice period."
+    },
+    {
+      "company": "Cyvica Foundation",
+      "title": "Software Engineer, Web & Application Development",
+      "location": "Indore",
+      "date": "26 Dec 2026",
+      "status": "ask",
+      "stage": "Awaiting reply",
+      "ref": "4504249674",
+      "detail": "Hybrid full-time role open to graduates. React, Node.js, APIs and databases. Confirm paid employment status as well as pay and hours.",
+      "listing": "4504249674"
+    },
+    {
+      "company": "AuxoAI",
+      "title": "AI Engineer (FDE)",
+      "location": "Mumbai, Bengaluru, Hyderabad or Gurugram",
+      "date": "25 Dec 2026",
+      "status": "ask",
+      "stage": "Awaiting reply",
+      "ref": "",
+      "detail": "Three days in the office per week. The employer asks for 1–3 years building production AI systems. Verify whether internship experience counts."
+    },
+    {
+      "company": "MSD",
+      "title": "Associate Specialist, Forward Deployment Engineer",
+      "location": "Hyderabad",
+      "date": "25 Dec 2026",
+      "status": "ask",
+      "stage": "Awaiting reply",
+      "ref": "R432138",
+      "detail": "Full-stack and AI work. Check whether internship experience counts toward the one-year requirement. Confirm compensation and hours before the conditional cutoff.",
+      "deadline": "30 Dec 2026",
+      "dueNote": "Apply by 30 Dec only if eligibility, pay and hours are confirmed. The employer ends applications the night before 31 Dec. The time zone is unspecified, so the exact IST cutoff is unknown.",
+      "deadlineLabel": "Conditional cutoff"
+    },
+    {
+      "company": "Vodafone VOIS",
+      "title": "Machine Learning Engineer, Generative AI & Agentic AI",
+      "location": "Pune",
+      "date": "25 Dec 2026",
+      "status": "ask",
+      "stage": "Awaiting reply",
+      "ref": "294367",
+      "detail": "Hybrid opening. Await confirmation of early-career eligibility, compensation and work schedule."
+    },
+    {
+      "company": "SCOI",
+      "title": "Junior Full Stack Developer",
+      "location": "Pune",
+      "date": "25 Dec 2026",
+      "status": "ask",
+      "stage": "Awaiting reply",
+      "ref": "",
+      "detail": "Hybrid role that counts internships and strong projects. The form offers a 30-day notice period. A separate inquiry went to the form owner. The application remains blank."
+    },
+    {
+      "company": "Yakbos",
+      "title": "Graduate AI/ML Engineer",
+      "location": "Bengaluru or Shillong",
+      "date": "25 Dec 2026",
+      "status": "ask",
+      "stage": "Awaiting reply",
+      "ref": "",
+      "detail": "The first inquiry failed. A joint question about both openings was sent through YTC Ventures. A response from the engineering team is pending.",
+      "joint": true
+    },
+    {
+      "company": "Yakbos",
+      "title": "Junior Full Stack Developer",
+      "location": "Bengaluru or Shillong",
+      "date": "25 Dec 2026",
+      "status": "ask",
+      "stage": "Awaiting reply",
+      "ref": "",
+      "detail": "The first inquiry failed. A joint question about both openings was sent through YTC Ventures. A response from the engineering team is pending.",
+      "joint": true
+    },
+    {
+      "company": "Zycus",
+      "title": "Core GenAI Engineer, 2026 Graduate",
+      "location": "Mumbai",
+      "date": "25 Dec 2026",
+      "status": "ask",
+      "stage": "Awaiting reply",
+      "ref": "JYD4N4ZJG",
+      "detail": "Hybrid role for 0–2 years of experience. A request to forward the compensation and hours question to India recruiting is pending."
+    },
+    {
+      "company": "GROWLOC",
+      "title": "Full Stack Software Engineer",
+      "location": "Pune",
+      "date": "25 Dec 2026",
+      "status": "ask",
+      "stage": "Awaiting reply",
+      "ref": "4504217019",
+      "detail": "The inquiry was sent at noon IST on 25 Dec. Compensation and fixed daytime hours are still unconfirmed.",
+      "listing": "4504217019"
+    },
+    {
+      "company": "Xomiro",
+      "title": "Full Stack Developer, AI & Cloud",
+      "location": "Bengaluru",
+      "date": "25 Dec 2026",
+      "status": "ask",
+      "stage": "Awaiting reply",
+      "ref": "",
+      "detail": "Advertised ranges were ₹20–25 LPA and ₹20–24 LPA. Confirm the early-career offer, fixed schedule and whether the internship counts toward a year of experience."
+    },
+    {
+      "company": "ADEL",
+      "title": "Forward Deployed Engineer",
+      "location": "Bengaluru",
+      "date": "25 Dec 2026",
+      "status": "ask",
+      "stage": "Awaiting reply",
+      "ref": "ADEL-FDE-BLR",
+      "detail": "Confirm hybrid employment, early-career compensation and fixed hours during client deployments."
+    },
+    {
+      "company": "Weaver India",
+      "title": "Associate, AI & Valuation Automation",
+      "location": "Hyderabad",
+      "date": "25 Dec 2026",
+      "status": "ask",
+      "stage": "Awaiting reply",
+      "ref": "ASSOC003332",
+      "detail": "The employer accepts 0–2 years of experience, including projects and internships. India recruiting was asked to confirm pay and hours.",
+      "listing": "4495179449"
+    },
+    {
+      "company": "GoSuper",
+      "title": "Junior Fullstack Developer",
+      "location": "Bengaluru",
+      "date": "25 Dec 2026",
+      "status": "ask",
+      "stage": "Auto-reply",
+      "ref": "",
+      "detail": "An automated response directed the question to another contact. A follow-up inquiry was sent. The application would lead to a personal screening. No test started or deadline received."
+    },
+    {
+      "company": "Lyzr",
+      "title": "Core Engineer, Platform",
+      "location": "Bengaluru",
+      "date": "24 Dec 2026",
+      "status": "ask",
+      "stage": "Awaiting reply",
+      "ref": "",
+      "detail": "An inquiry was sent for the platform team. Annual compensation and fixed hours remain unconfirmed."
+    },
+    {
+      "company": "Vera",
+      "title": "Graduate Forward Deployed Engineer",
+      "location": "India",
+      "date": "24 Dec 2026",
+      "status": "ask",
+      "stage": "Acknowledged",
+      "ref": "",
+      "detail": "The careers form acknowledged the inquiry and indicated two business days for a response. Pay and hours remain unconfirmed."
+    },
+    {
+      "company": "Gradiante Creatives",
+      "title": "GenAI & Agentic AI Developer",
+      "location": "Bengaluru",
+      "date": "24 Dec 2026",
+      "status": "ask",
+      "stage": "Acknowledged",
+      "ref": "",
+      "detail": "The careers form acknowledged the inquiry and indicated one business day for a response. The question concerns the full-time hybrid option."
+    },
+    {
+      "company": "HPE Aruba Networking",
+      "title": "AIML Cloud Developer",
+      "location": "Bengaluru",
+      "date": "27 Dec 2026",
+      "status": "hold",
+      "stage": "On hold",
+      "ref": "1205109",
+      "detail": "Hybrid with two office days per week on average. The employer typically expects 1–3 years. Confirm internship credit, technical fit, compensation and hours. A recruiting contact is needed."
+    },
+    {
+      "company": "Qualcomm",
+      "title": "Associate Agentic Application Developer",
+      "location": "Bengaluru",
+      "date": "26 Dec 2026",
+      "status": "hold",
+      "stage": "On hold",
+      "ref": "3099872",
+      "detail": "The role accepts 0–2 years, including internships and projects. Hybrid status, annual pay and fixed hours need verification."
+    },
+    {
+      "company": "Fractal",
+      "title": "Fullstack Developer",
+      "location": "Bengaluru",
+      "date": "26 Dec 2026",
+      "status": "hold",
+      "stage": "On hold",
+      "ref": "SR-15683",
+      "detail": "The work involves AWS Lex and API integrations. Hybrid status is unclear. Confirm the work arrangement before sending an inquiry."
+    },
+    {
+      "company": "Shades of Web",
+      "title": "Junior AI Engineer",
+      "location": "Pune",
+      "date": "26 Dec 2026",
+      "status": "hold",
+      "stage": "On hold",
+      "ref": "",
+      "detail": "A third-party listing describes a hybrid graduate opening. Find an official application route and a verified recruiting contact."
+    },
+    {
+      "company": "Cloudseed Technologies",
+      "title": "Generative AI Engineer",
+      "location": "Vijayapura",
+      "date": "26 Dec 2026",
+      "status": "hold",
+      "stage": "On hold",
+      "ref": "",
+      "detail": "Hybrid option for graduates. The application was available. Pay and hours are unspecified. The separate inquiry form requests additional profile details. Seek a recruiting inbox."
+    },
+    {
+      "company": "Ares Management",
+      "title": "Analyst, Full Stack Developer, Credit Technology",
+      "location": "Mumbai",
+      "date": "26 Dec 2026",
+      "status": "hold",
+      "stage": "On hold",
+      "ref": "R8709",
+      "detail": "Hybrid position asking for 1–2 years. Internships and coursework are mentioned. Verify internship credit, pay and hours. No confirmed recruiting contact or fixed deadline."
+    },
+    {
+      "company": "VH Consulting India",
+      "title": "Associate Forward Deployed Engineer",
+      "location": "Mumbai",
+      "date": "26 Dec 2026",
+      "status": "hold",
+      "stage": "On hold",
+      "ref": "4506360177",
+      "detail": "Open to candidates with 0–3 years, internships and shipped projects. The location label and description conflict. Verify hybrid work and hands-on Claude experience.",
+      "listing": "4506360177"
+    },
+    {
+      "company": "OpenAI",
+      "title": "Applied AI Engineer",
+      "location": "Mumbai",
+      "date": "26 Dec 2026",
+      "status": "hold",
+      "stage": "On hold",
+      "ref": "",
+      "detail": "The description covers customer deployments, production AI and evaluation. Mumbai has a three-day office schedule. Other location labels conflict. Check eligibility, pay, hours and recruiting contact."
+    },
+    {
+      "company": "SriVoraTech",
+      "title": "Junior Full Stack Developer",
+      "location": "Hyderabad",
+      "date": "26 Dec 2026",
+      "status": "hold",
+      "stage": "On hold",
+      "ref": "",
+      "detail": "Hybrid position for 0–1 year of experience, with React and APIs. The company lists general hours of 9 AM–8 PM Monday to Saturday. Role-specific hours still need confirmation."
+    },
+    {
+      "company": "Trafigura",
+      "title": "Associate Forward Deployed Engineer",
+      "location": "Mumbai",
+      "date": "26 Dec 2026",
+      "status": "hold",
+      "stage": "On hold",
+      "ref": "R-019220",
+      "detail": "The employer accepts 0–2 years and lists the BKC office. Hybrid work, annual pay and hours remain unconfirmed."
+    },
+    {
+      "company": "Vidura Consulting",
+      "title": "Forward Deployed Engineer",
+      "location": "Bengaluru",
+      "date": "25 Dec 2026",
+      "status": "hold",
+      "stage": "On hold",
+      "ref": "",
+      "detail": "The first inquiry failed. All six application links lead to the same unavailable mailbox. Find a different verified hiring contact. The client booking form is unsuitable."
+    },
+    {
+      "company": "Digitals AI",
+      "title": "Generative AI Engineer, Freshers 2026/27",
+      "location": "Hyderabad",
+      "date": "25 Dec 2026",
+      "status": "hold",
+      "stage": "On hold",
+      "ref": "",
+      "detail": "Hybrid opportunity for recent computer science graduates. The form asks for expected salary. Verify the recruiting contact, compensation and schedule."
+    }
+  ],
+  "issues": [
+    {
+      "company": "Yakbos",
+      "date": "25 Dec 2026",
+      "detail": "The first inquiry failed because the mailbox was full. An alternate was sent through YTC Ventures at 10:40 AM IST for both openings. No further failure or reply was recorded."
+    },
+    {
+      "company": "Vidura Consulting",
+      "date": "25 Dec 2026",
+      "detail": "The recipient address did not exist. The company still lists it on the careers page. Outreach is on hold until a separate recruiting route is verified."
+    }
+  ],
+  "reports": [
+    {
+      "title": "27 Dec 2026 · Overnight search",
+      "summary": "Three inquiries covered four more openings. No new applications.",
+      "detail": "Gartner sent an automated reply. No new decision, interview, assessment or confirmed terms were recorded. Questions remain open for 30 roles across 27 companies. Twelve leads are on hold."
+    },
+    {
+      "title": "26 Dec 2026 · Evening search",
+      "summary": "Three inquiries covered four openings. No new applications.",
+      "detail": "The tracker reached 26 openings at 24 companies awaiting replies. Four job alerts were reviewed. No new delivery failure, screening or employer decision was recorded."
+    },
+    {
+      "title": "26 Dec 2026 · Scheduled search",
+      "summary": "Three new inquiries brought the day’s total to seven.",
+      "detail": "The Microsoft portal confirmed both closed applications. Research Fellow remains submitted. There were 22 openings at 21 companies awaiting replies. No new applications, interviews or assessments."
+    },
+    {
+      "title": "26 Dec 2026 · Morning search",
+      "summary": "Four new inquiries and no new applications.",
+      "detail": "Nineteen openings across 18 companies were awaiting replies. The Microsoft Hyderabad decision matched the portal. The SpaceX reminder related to the existing submission."
+    },
+    {
+      "title": "25 Dec 2026 · Application review",
+      "summary": "Four independent submissions verified. Two were active and two declined.",
+      "detail": "One SpaceX submission belongs to the current search. Three older submissions were with Microsoft. GROWLOC was sent. Fifteen openings at 14 companies awaited answers. Two inquiries encountered delivery failures."
+    }
+  ],
+  "screening": [
+    {
+      "title": "27 Dec 2026 · Job alerts",
+      "detail": "ExtraCompass advertised ₹16 LPA but the listing led to a homepage. Brain Inventory required 5–8 years of experience. Neither provided a verified match."
+    },
+    {
+      "title": "27 Dec 2026 · Eligibility",
+      "detail": "Capgemini required 7+ years and MSD R430229 sought roughly 2–3 years. AZ4C listed conflicting remote and hybrid arrangements. TheWebVale offered remote work and flexible hours."
+    },
+    {
+      "title": "26 Dec 2026 · Alert review",
+      "detail": "Stage-X and Daffod showed salary estimates below the threshold. Titan advertised a BOQ Executive role at ₹8 LPA. IntentX capped base pay at ₹15 lakh."
+    },
+    {
+      "title": "26 Dec 2026 · Closed or unavailable roles",
+      "detail": "NTT DATA R151207 had conflicting availability and no working form. SpotDraft, TraceLink, Accuris, Jais Brandworks and ByteX were unavailable or closed."
+    },
+    {
+      "title": "26 Dec 2026 · Experience and schedules",
+      "detail": "WPP, Warner Music, Refold, Sia, Adobe, Kyndryl, OrangeMantra, IBM, Visteon and another MSD opening required more experience. Zendesk and MailerMen were remote. Grundfos and Zebra described flexible hours."
+    },
+    {
+      "title": "26 Dec 2026 · Technical requirements",
+      "detail": "The PayPal, Anthrasec and SAP openings required specific Java, C# or SAP skills. Emerson required power-plant automation experience."
+    },
+    {
+      "title": "25 Dec 2026 · Earlier exclusions",
+      "detail": "Zimmer Biomet specified 11 AM–8 PM. Cyncly and PUMA required at least two years. ID8NXT and Delphi had closed. Kodense offered ₹4 LPA and MrMed required five office days."
+    }
+  ],
+  "extras": [
+    {
+      "title": "Microsoft · Software Engineer · Hyderabad",
+      "detail": "Job 200050103 remains an unsubmitted draft outside the selected roles. The position concerns Windows device optimization. It is excluded from the application count."
+    },
+    {
+      "title": "Referrals and reminders",
+      "detail": "Earlier Microsoft referral notices did not establish additional submissions. A LinkedIn reminder concerned the existing SpaceX application. Neither counts as a new application."
+    },
+    {
+      "title": "Pending mail",
+      "detail": "No inquiry was scheduled at the latest review. An obsolete Yakbos draft remains unsent."
+    }
+  ]
+}

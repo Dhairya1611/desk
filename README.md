@@ -1,5 +1,7 @@
 # Job Desk
 
-A private job dashboard with a GitHub Pages shortcut. Select **Open on this Mac** in a paired browser to remember the shortcut. Future visits navigate directly to the dashboard running on the same Mac. The public page cannot read the dashboard, its credentials or its updates.
+[View the dashboard](https://dhairya1611.github.io/desk/)
 
-Use `#viewer` to manage automatic opening or preview a fictional example. The optional file viewer reads a local copy in the current tab. No private records are included here.
+A public, read-only job search tracker. The dashboard fetches the published records on load, once a minute while visible and whenever the tab becomes visible. Search, filters and bookmarks run in the browser.
+
+The public dataset contains reviewed summaries and job information. Private correspondence, contact details, candidate accounts and the original journal stay off this site. Booking an interview, applying and messaging are outside the dashboard.
