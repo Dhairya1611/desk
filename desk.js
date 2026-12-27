@@ -19,7 +19,7 @@ function rich(s){
 }
 let d,source,manual=false,timer,activeKey,reading=false,fileHandle,modified;
 let saved=[],notes={};
-// No persistent storage on a shared Pages domain.
+// The shared Pages origin only remembers the local opening preference.
 function persist(){return true}
 function toast(s){clearTimeout(timer);$('#toast').textContent=s;$('#toast').hidden=false;timer=setTimeout(()=>$('#toast').hidden=true,3100)}
 const initial=()=>({tab:'all',q:'',city:'',stage:'',sort:'priority',page:1});
@@ -259,6 +259,11 @@ document.addEventListener('click',async e=>{
     case 'sync': syncBox();break;
     case 'disconnect':location.reload();break;
     case 'refresh':modal.close();checkLocal(true);break;
+    case 'local':openPrivate(true);break;
+    case 'forget':{
+      try{localStorage.removeItem(shortcutKey)}catch{}
+      welcome();toast('Automatic opening disabled for this browser');break
+    }
     case 'sample':sample();break;
     case 'import':chooseFile();break;
     case 'profile':if(d)profile();break;
@@ -333,30 +338,30 @@ function applySource(data,temporary=false){
 }
 
 
-const welcome=()=>{
+const shortcutKey='desk.openOnMac.v1';
+function prefersLocal(){
+  try{return localStorage.getItem(shortcutKey)==='yes'}catch{return false}
+}
+function openPrivate(remember){
+  if(remember){try{localStorage.setItem(shortcutKey,'yes')}catch{}}
+  const section=['#updates','#log','#saved'].includes(location.hash)?location.hash:'';
+  // Top-level navigation only. The public page never reads from the private service.
+  location.replace('http://127.0.0.1:49731/'+section);
+}
+function welcome(){
   document.body.classList.add('welcome');
   main.innerHTML=`<section class="start card">
-    <div class="splash">${ribbon()}<span>${icon('briefcase-business',28)}</span><h1>Job search dashboard</h1>
-    <p>See your applications, hiring updates and next steps in one place.</p></div>
-    <div class="opening"><button class="drop" id="drop" data-action="import">
-      <span class="tile blue">${icon('folder-open',22)}</span><b>Open your search log</b>
-      <span>Choose Job-search-log.md or drop it here</span>
-      <span class="primaryButton">Choose file</span></button>
-      <p>${icon('lock-keyhole',16)}<span>Your file stays on this device. The page reads it in this tab without uploading it.</span></p>
-      <button class="text" data-action="sample">Preview with example data</button>
+    <div class="splash">${ribbon()}<span>${icon('briefcase-business',28)}</span><h1>Job Desk</h1>
+    <p>Track applications, recruiter replies and deadlines in one place.</p></div>
+    <div class="opening">
+      <button class="primaryButton launch" data-action="local">Open on this Mac ${icon('chevron-right',18)}</button>
+      <p>${icon('lock-keyhole',17)}<span>Use your paired browser on the Mac running Job Desk. This browser will open the dashboard automatically next time. Your data stays on your Mac.</span></p>
+      ${prefersLocal()?btn('forget','Stop opening automatically','text'):''}
+      <details><summary>Other options</summary>
+      <p>Preview the layout with example data or view a local copy in this tab.</p>
+      <div class="actions">${btn('sample','View example','secondary')}${btn('import','Offline copy','secondary')}</div></details>
     </div></section>`;
-  const drop=$('#drop');
-  for(let e of ['dragenter','dragover','dragleave','drop'])drop.addEventListener(e,async ev=>{
-    ev.preventDefault();
-    drop.classList.toggle('over',['dragenter','dragover'].includes(e));
-    if(e==='drop'){
-      const f=ev.dataTransfer.files[0],item=ev.dataTransfer.items[0];
-      let handle;
-      try{handle=await item?.getAsFileSystemHandle?.()}catch{}
-      await showFile(f,handle);
-    }
-  });
-};
+}
 function sample(){
  const demo=`# Example job search
 Updated 1 Jan 2026 · Example data
@@ -430,6 +435,8 @@ $('#import').addEventListener('change',async e=>{
  const f=e.target.files[0];if(f)await showFile(f);e.target.value='';
 });
 document.querySelectorAll('[data-i]').forEach(el=>el.outerHTML=icon(el.dataset.i,16));
-welcome();
+if(window.top===window.self && (location.hash==='#mac'||(location.hash!=='#viewer'&&prefersLocal()))){
+  openPrivate(false);
+}else welcome();
 setInterval(checkLocal,60000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkLocal()});

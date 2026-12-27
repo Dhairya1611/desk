@@ -224,7 +224,7 @@ blockquote{margin:15px 0;padding-left:16px;border-left:3px solid #b4c8f0}
 @media(max-width:375px){.metricTop .tile{display:none}.summary{display:flex}.tools .secondary span{display:none}.bar .secondary{font-size:.8rem}}
 
 .welcome .tools,.welcome nav{display:none}
-.welcome .top:after{content:'Private file viewer';color:#52617a;font-size:.875rem;margin-left:auto}
+.welcome .top:after{content:'Private dashboard';color:#52617a;font-size:.875rem;margin-left:auto}
 .welcome main{display:grid;place-items:center;padding:clamp(26px,7vh,80px) 0}
 .start{width:min(100%,530px);overflow:hidden;box-shadow:0 10px 50px #132b5912}
 .splash{position:relative;background:linear-gradient(115deg,#1c43c5,#3a6dff);padding:32px 36px;color:white;overflow:hidden}
@@ -235,11 +235,8 @@ blockquote{margin:15px 0;padding-left:16px;border-left:3px solid #b4c8f0}
 .opening{padding:28px;text-align:center}
 .opening p{display:flex;text-align:left;gap:10px;margin:22px 3px 17px;color:var(--muted);font-size:.91rem}
 .opening p svg{margin-top:3px}
-.drop{width:100%;padding:26px 12px;border-radius:14px;border:1.5px dashed #a9b9de;background:#f7faff;display:flex;flex-direction:column}
-.drop:hover,.drop.over{border-color:#205aea;background:#eef4ff}
-.drop .tile{width:42px;height:42px;margin-bottom:4px}
-.drop b{font-size:1.1rem;letter-spacing:-.35px}
-.drop b+span{font-size:.9rem;color:var(--muted)}
-.drop .primaryButton{margin-top:10px;padding:0 24px;min-height:43px}
-@media(max-width:500px){.opening,.splash{padding:22px}.splash h1{font-size:1.53rem}.drop{padding:20px 12px}}
-
+.opening .launch{width:100%;min-height:48px;font-size:1rem}
+.opening details{border-top:1px solid var(--border);padding-top:16px;margin-top:18px}
+.opening summary{color:var(--muted);cursor:pointer;font-size:.9rem}
+.opening .actions{justify-content:center}
+@media(max-width:500px){.opening,.splash{padding:22px}.splash h1{font-size:1.53rem}}
