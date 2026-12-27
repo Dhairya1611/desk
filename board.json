@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "27 Dec 2026 · 2:09 AM IST",
+  "updated": "27 Dec 2026 · 3:48 PM IST",
   "roles": [
     {
       "company": "SpaceX",
@@ -46,6 +46,16 @@
       "ref": "200047330",
       "detail": "Microsoft declined the application on 25 Dec at 9:38 PM IST. The portal shows the inactive decision. No further action.",
       "independent": true
+    },
+    {
+      "company": "HPE Aruba Networking",
+      "title": "AIML Cloud Developer",
+      "location": "Bengaluru",
+      "date": "27 Dec 2026",
+      "status": "ask",
+      "stage": "Awaiting reply",
+      "ref": "1205109",
+      "detail": "Hybrid, typically two days in the office each week. The application page opened, but availability needs confirmation because the listing gave conflicting signals. Asked whether internships count toward the typical 1–3 years, whether annual pay exceeds ₹15 lakh and whether daytime hours are fixed. No application submitted."
     },
     {
       "company": "Gartner",
@@ -364,16 +374,6 @@
       "detail": "The careers form acknowledged the inquiry and indicated one business day for a response. The question concerns the full-time hybrid option."
     },
     {
-      "company": "HPE Aruba Networking",
-      "title": "AIML Cloud Developer",
-      "location": "Bengaluru",
-      "date": "27 Dec 2026",
-      "status": "hold",
-      "stage": "On hold",
-      "ref": "1205109",
-      "detail": "Hybrid with two office days per week on average. The employer typically expects 1–3 years. Confirm internship credit, technical fit, compensation and hours. A recruiting contact is needed."
-    },
-    {
       "company": "Qualcomm",
       "title": "Associate Agentic Application Developer",
       "location": "Bengaluru",
@@ -411,7 +411,8 @@
       "status": "hold",
       "stage": "On hold",
       "ref": "",
-      "detail": "Hybrid option for graduates. The application was available. Pay and hours are unspecified. The separate inquiry form requests additional profile details. Seek a recruiting inbox."
+      "detail": "The graduate role has a hybrid option. A careers inquiry about compensation and fixed daytime hours is ready. Human verification is still required before it can be sent.",
+      "action": "Complete the human check in the prepared careers form and submit the question once. If a confirmation already appeared, do not send again. Wait for confirmation of pay and hours before applying. No deadline was listed."
     },
     {
       "company": "Ares Management",
@@ -452,7 +453,7 @@
       "status": "hold",
       "stage": "On hold",
       "ref": "",
-      "detail": "Hybrid position for 0–1 year of experience, with React and APIs. The company lists general hours of 9 AM–8 PM Monday to Saturday. Role-specific hours still need confirmation."
+      "detail": "Hybrid role for 0–1 year of experience, with React and APIs. The company lists general hours of 9 AM–8 PM Monday to Saturday. A verified hiring contact is needed to check role-specific hours and annual pay."
     },
     {
       "company": "Trafigura",
@@ -499,6 +500,11 @@
   ],
   "reports": [
     {
+      "title": "27 Dec 2026 · Daily search and hold review",
+      "summary": "No new applications. One new inquiry went to HPE about availability, internship credit, pay and hours. Eleven of the original twelve leads remain on hold. Questions are pending for 31 roles at 28 employers.",
+      "detail": "Two of four existing submissions remain active. SpaceX acknowledged receipt. Microsoft shows the Research Fellow submission but the separate recommendation needs checking with the writer. No new decision, invitation, confirmed terms or delivery failure. Cloudseed’s question is ready for human verification. The 30 Dec MSD cutoff remains conditional on eligibility and terms."
+    },
+    {
       "title": "27 Dec 2026 · Overnight search",
       "summary": "Three inquiries covered four more openings. No new applications.",
       "detail": "Gartner sent an automated reply. No new decision, interview, assessment or confirmed terms were recorded. Questions remain open for 30 roles across 27 companies. Twelve leads are on hold."
@@ -525,6 +531,14 @@
     }
   ],
   "screening": [
+    {
+      "title": "27 Dec 2026 · Why 11 leads remain on hold",
+      "detail": "Hybrid work is unclear or inconsistent at Qualcomm, Fractal, Trafigura and VH Consulting. Ares, OpenAI, SriVoraTech and Digitals AI still lack a verified hiring contact for questions. Shades of Web needs an official application route. The published Vidura address failed. Cloudseed requires human verification. HPE moved from hold to awaiting reply. None of the original 12 had confirmation of both annual pay above ₹15 lakh and fixed daytime hours."
+    },
+    {
+      "title": "27 Dec 2026 · New alerts and employer checks",
+      "detail": "Four Indeed alerts listed 43 jobs before removing duplicates. Other alerts included internships, backend engineering and business analysis. The Qualcomm link carried no submission confirmation. Fortive’s associate AI listing was closed. UptimeAI’s full-stack vacancy was unavailable. HBSPL advertised ₹3–8 lakh per year, Trizen wanted immediate joining and CGI specified a 1–10 PM shift. The new DHL machine learning role requires at least two years and is separate from the existing inquiry."
+    },
     {
       "title": "27 Dec 2026 · Job alerts",
       "detail": "ExtraCompass advertised ₹16 LPA but the listing led to a homepage. Brain Inventory required 5–8 years of experience. Neither provided a verified match."
