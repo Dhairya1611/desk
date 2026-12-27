@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "27 Dec 2026 · 3:48 PM IST",
+  "updated": "28 Dec 2026 · 12:24 AM IST",
   "roles": [
     {
       "company": "SpaceX",
@@ -411,8 +411,7 @@
       "status": "hold",
       "stage": "On hold",
       "ref": "",
-      "detail": "The graduate role has a hybrid option. A careers inquiry about compensation and fixed daytime hours is ready. Human verification is still required before it can be sent.",
-      "action": "Complete the human check in the prepared careers form and submit the question once. If a confirmation already appeared, do not send again. Wait for confirmation of pay and hours before applying. No deadline was listed."
+      "detail": "Hybrid graduate role. The careers form kept submission disabled after verification. On retry the verification widget failed to load correctly. No inquiry or application was submitted. No personal action is needed for this role. Pay and fixed hours are still unknown."
     },
     {
       "company": "Ares Management",
@@ -500,6 +499,11 @@
   ],
   "reports": [
     {
+      "title": "28 Dec 2026 · Overnight mail and alert review",
+      "summary": "Four Glassdoor alerts and a Zepto link brought no confirmed match. No new applications or decisions. Two of four existing applications remain active, 31 roles await answers and 11 remain on hold.",
+      "detail": "Cloudseed’s inquiry is blocked by the website, so no personal verification is requested. HPE has no reply or new failure. The only remaining personal check concerns the separate Microsoft recommendation. No known mandatory cutoff falls within 24 hours of this review."
+    },
+    {
       "title": "27 Dec 2026 · Daily search and hold review",
       "summary": "No new applications. One new inquiry went to HPE about availability, internship credit, pay and hours. Eleven of the original twelve leads remain on hold. Questions are pending for 31 roles at 28 employers.",
       "detail": "Two of four existing submissions remain active. SpaceX acknowledged receipt. Microsoft shows the Research Fellow submission but the separate recommendation needs checking with the writer. No new decision, invitation, confirmed terms or delivery failure. Cloudseed’s question is ready for human verification. The 30 Dec MSD cutoff remains conditional on eligibility and terms."
@@ -531,6 +535,10 @@
     }
   ],
   "screening": [
+    {
+      "title": "28 Dec 2026 · Glassdoor and WorkR",
+      "detail": "The latest alerts covered forward deployment, machine learning and programmer analyst roles. Kyndryl requires two or more years, Adobe requires eight and HCLTech requires ten. MrMed has no new evidence of hybrid work. The Zepto message was a social link without an application receipt. Microcom offered daytime hours but required remote work and rotating weekends, and its range started below the pay threshold."
+    },
     {
       "title": "27 Dec 2026 · Why 11 leads remain on hold",
       "detail": "Hybrid work is unclear or inconsistent at Qualcomm, Fractal, Trafigura and VH Consulting. Ares, OpenAI, SriVoraTech and Digitals AI still lack a verified hiring contact for questions. Shades of Web needs an official application route. The published Vidura address failed. Cloudseed requires human verification. HPE moved from hold to awaiting reply. None of the original 12 had confirmation of both annual pay above ₹15 lakh and fixed daytime hours."
