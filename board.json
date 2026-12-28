@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "28 Dec 2026 · 6:02 PM IST",
+  "updated": "28 Dec 2026 · 7:05 PM IST",
   "roles": [
     {
       "company": "SpaceX",
@@ -46,6 +46,26 @@
       "ref": "200047330",
       "detail": "Microsoft declined the application on 25 Dec at 9:38 PM IST. The portal shows the inactive decision. No further action.",
       "independent": true
+    },
+    {
+      "company": "YOHO Technologies",
+      "title": "Gen AI/ML Engineer - Fresher",
+      "location": "Chennai",
+      "date": "28 Dec 2026",
+      "status": "ask",
+      "stage": "Awaiting reply",
+      "ref": "",
+      "detail": "Hybrid, full-time role for zero to one year of experience. The employer lists a five-day week without pay or fixed hours. The application opens at sign-in. One inquiry covers both Chennai AI roles. Delivery is unconfirmed."
+    },
+    {
+      "company": "YOHO Technologies",
+      "title": "Gen AI/ML Python Developer - Fresher",
+      "location": "Chennai",
+      "date": "28 Dec 2026",
+      "status": "ask",
+      "stage": "Awaiting reply",
+      "ref": "",
+      "detail": "Hybrid, full-time opening for early-career Python developers. The posting asks for a short joining window without stating a limit. The same inquiry covers compensation, fixed hours and whether 30 days is acceptable. The application opens at sign-in."
     },
     {
       "company": "HackerRank",
@@ -539,6 +559,11 @@
   ],
   "reports": [
     {
+      "title": "28 Dec 2026 · Evening alert review and search",
+      "summary": "Six job alerts reviewed. One new inquiry covers two hybrid AI positions in Chennai. No new applications, employer decisions or screening requests. Two of four existing applications remain active. Answers are pending for 34 openings at 30 employers, with 14 more on hold.",
+      "detail": "Both YOHO roles list five working days without confirming annual pay or fixed hours. The Python role also needs confirmation of the joining window. The OpenAI application form remains open. MSD still lists the conditional 30 Dec cutoff. No new candidate action."
+    },
+    {
       "title": "28 Dec 2026 · Evening mail check",
       "summary": "Four existing applications, two active and two closed. No new application, decision, interview or assessment. The noon inquiry to HackerRank brings the total awaiting answers to 32 openings at 29 employers. Fourteen leads are on hold.",
       "detail": "Two full-stack openings at Kwiko and one at Vaynex lack confirmed terms. Cloudseed still blocked submission after verification. The latest job digest contains recommendations for review. No mandatory step has a known deadline in the next 24 hours. The 30 Dec MSD cutoff remains conditional."
@@ -580,6 +605,10 @@
     }
   ],
   "screening": [
+    {
+      "title": "28 Dec 2026 · Alert checks and additional roles",
+      "detail": "The Microsoft alert covered product management. The LinkedIn digest included an existing OpenAI lead and roles with seniority or office requirements. ExtraCompass was remote with a ₹12–16 lakh range. No morning digest established a match. YOHO’s two other forward-deployed roles require some schedule flexibility. Live2 AI requires office attendance for its AI Engineer role. Trizen requires an immediate start. The Lydertronics and Mistral links no longer accepted applications."
+    },
     {
       "title": "28 Dec 2026 · Noon alerts and evening review",
       "detail": "ExtraCompass advertised up to ₹16 lakh, but the listing showed a ₹12–16 lakh range and work from home. The other noon alerts did not establish an eligible role with confirmed compensation and fixed hours. The later LinkedIn digest listed six jobs for the next review."
