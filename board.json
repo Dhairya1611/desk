@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "28 Dec 2026 · 12:24 AM IST",
+  "updated": "28 Dec 2026 · 6:02 PM IST",
   "roles": [
     {
       "company": "SpaceX",
@@ -46,6 +46,16 @@
       "ref": "200047330",
       "detail": "Microsoft declined the application on 25 Dec at 9:38 PM IST. The portal shows the inactive decision. No further action.",
       "independent": true
+    },
+    {
+      "company": "HackerRank",
+      "title": "Forward Deployed Engineer",
+      "location": "Bengaluru",
+      "date": "28 Dec 2026",
+      "status": "ask",
+      "stage": "Awaiting reply",
+      "ref": "7461142",
+      "detail": "The hybrid role asks about three or more office days per week and customer travel. An inquiry was sent on 28 Dec about early-career eligibility, annual compensation and fixed hours on customer visits. Delivery remains unconfirmed. No application submitted."
     },
     {
       "company": "HPE Aruba Networking",
@@ -374,6 +384,36 @@
       "detail": "The careers form acknowledged the inquiry and indicated one business day for a response. The question concerns the full-time hybrid option."
     },
     {
+      "company": "Kwiko Technologies",
+      "title": "Full Stack Developer (Python)",
+      "location": "Bengaluru",
+      "date": "28 Dec 2026",
+      "status": "hold",
+      "stage": "On hold",
+      "ref": "",
+      "detail": "Full-time hybrid opening for early-career developers. The application form requires sign-in. Whether it accepts responses remains unverified. Pay, hours and a separate hiring contact are unconfirmed."
+    },
+    {
+      "company": "Kwiko Technologies",
+      "title": "Full Stack Developer (MERN)",
+      "location": "Bengaluru",
+      "date": "28 Dec 2026",
+      "status": "hold",
+      "stage": "On hold",
+      "ref": "",
+      "detail": "Full-time hybrid opening for early-career developers. The shared application form requires sign-in. Whether it accepts responses remains unverified. Pay, hours and a separate hiring contact are unconfirmed."
+    },
+    {
+      "company": "Vaynex",
+      "title": "Full-Stack Developer (Node.js & PostgreSQL)",
+      "location": "India",
+      "date": "28 Dec 2026",
+      "status": "hold",
+      "stage": "On hold",
+      "ref": "",
+      "detail": "Remote or hybrid role for zero to two years of experience. The employer offers an application form. The hybrid office location, annual compensation, fixed hours and a separate hiring contact remain unconfirmed."
+    },
+    {
       "company": "Qualcomm",
       "title": "Associate Agentic Application Developer",
       "location": "Bengaluru",
@@ -411,7 +451,7 @@
       "status": "hold",
       "stage": "On hold",
       "ref": "",
-      "detail": "Hybrid graduate role. The careers form kept submission disabled after verification. On retry the verification widget failed to load correctly. No inquiry or application was submitted. No personal action is needed for this role. Pay and fixed hours are still unknown."
+      "detail": "The careers form showed verification complete on 28 Dec but kept submission disabled. No inquiry or application was submitted. Pay and fixed hours are unconfirmed. No candidate action is needed."
     },
     {
       "company": "Ares Management",
@@ -499,6 +539,11 @@
   ],
   "reports": [
     {
+      "title": "28 Dec 2026 · Evening mail check",
+      "summary": "Four existing applications, two active and two closed. No new application, decision, interview or assessment. The noon inquiry to HackerRank brings the total awaiting answers to 32 openings at 29 employers. Fourteen leads are on hold.",
+      "detail": "Two full-stack openings at Kwiko and one at Vaynex lack confirmed terms. Cloudseed still blocked submission after verification. The latest job digest contains recommendations for review. No mandatory step has a known deadline in the next 24 hours. The 30 Dec MSD cutoff remains conditional."
+    },
+    {
       "title": "28 Dec 2026 · Overnight mail and alert review",
       "summary": "Four Glassdoor alerts and a Zepto link brought no confirmed match. No new applications or decisions. Two of four existing applications remain active, 31 roles await answers and 11 remain on hold.",
       "detail": "Cloudseed’s inquiry is blocked by the website, so no personal verification is requested. HPE has no reply or new failure. The only remaining personal check concerns the separate Microsoft recommendation. No known mandatory cutoff falls within 24 hours of this review."
@@ -535,6 +580,10 @@
     }
   ],
   "screening": [
+    {
+      "title": "28 Dec 2026 · Noon alerts and evening review",
+      "detail": "ExtraCompass advertised up to ₹16 lakh, but the listing showed a ₹12–16 lakh range and work from home. The other noon alerts did not establish an eligible role with confirmed compensation and fixed hours. The later LinkedIn digest listed six jobs for the next review."
+    },
     {
       "title": "28 Dec 2026 · Glassdoor and WorkR",
       "detail": "The latest alerts covered forward deployment, machine learning and programmer analyst roles. Kyndryl requires two or more years, Adobe requires eight and HCLTech requires ten. MrMed has no new evidence of hybrid work. The Zepto message was a social link without an application receipt. Microcom offered daytime hours but required remote work and rotating weekends, and its range started below the pay threshold."
