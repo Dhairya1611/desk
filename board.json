@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "28 Dec 2026 · 7:25 PM IST",
+  "updated": "28 Dec 2026 · 11:39 PM IST",
   "roles": [
     {
       "company": "SpaceX",
@@ -46,6 +46,26 @@
       "ref": "200047330",
       "detail": "Microsoft declined the application on 25 Dec at 9:38 PM IST. The portal shows the inactive decision. No further action.",
       "independent": true
+    },
+    {
+      "company": "SuperApp",
+      "title": "Software Engineer, Full-Stack (Early Careers)",
+      "location": "Bengaluru",
+      "date": "28 Dec 2026",
+      "status": "ask",
+      "stage": "Awaiting reply",
+      "ref": "8829824002",
+      "detail": "The employer confirms a hybrid opening. One to two years of experience is preferred. Wellfound lists ₹28–30.8 lakh and a relocation restriction. Asked recruiting to verify early-career pay, fixed hours and eligibility for independent relocation."
+    },
+    {
+      "company": "Healthi",
+      "title": "Full Stack Software Development Engineer (SDE-1)",
+      "location": "Bengaluru",
+      "date": "28 Dec 2026",
+      "status": "ask",
+      "stage": "Awaiting reply",
+      "ref": "",
+      "detail": "The form specifies about two office days a week and includes a 30-day notice option. Asked the hiring team about fixed hours and annual pay. Confirm the form owner, required answers, résumé sharing and data consent before any submission."
     },
     {
       "company": "Genpact",
@@ -476,6 +496,16 @@
       "detail": "The careers form acknowledged the inquiry and indicated one business day for a response. The question concerns the full-time hybrid option."
     },
     {
+      "company": "Pravāh",
+      "title": "Forward Deployed Engineer",
+      "location": "Bengaluru",
+      "date": "28 Dec 2026",
+      "status": "hold",
+      "stage": "On hold",
+      "ref": "",
+      "detail": "Three full-time hybrid positions under one posting. The role involves travel on short notice. Pay is estimated and exact hours are unknown. The employer lists an application link, but its form fields did not load. No separate recruiting contact verified."
+    },
+    {
       "company": "Kwiko Technologies",
       "title": "Full Stack Developer (Python)",
       "location": "Bengaluru",
@@ -483,7 +513,7 @@
       "status": "hold",
       "stage": "On hold",
       "ref": "",
-      "detail": "Hybrid, full-time Python position for recent graduates. The shared application form requires Google sign-in. Acceptance of responses, pay and hours are unconfirmed. No separate recruiting contact verified."
+      "detail": "The Python role is still listed as hybrid and open to graduates. The shared form requires Google sign-in before it shows whether it accepts responses. No separate recruiting contact or confirmed terms."
     },
     {
       "company": "Kwiko Technologies",
@@ -493,7 +523,7 @@
       "status": "hold",
       "stage": "On hold",
       "ref": "",
-      "detail": "Hybrid, full-time MERN position for recent graduates. The same sign-in requirement applies. No separate recruiting contact or confirmation of pay and hours."
+      "detail": "The hybrid MERN role is open to graduates. It has the same sign-in step as the Python role. No independent hiring contact found to confirm pay and fixed hours."
     },
     {
       "company": "Vaynex",
@@ -503,7 +533,7 @@
       "status": "hold",
       "stage": "On hold",
       "ref": "",
-      "detail": "The role lists remote or hybrid work for 0–2 years of experience. The application asks for a phone number and offers no separate inquiry option. The hybrid office, pay and hours remain unconfirmed."
+      "detail": "The full-time role lists both remote and hybrid arrangements for 0–2 years. The form requests a phone number. The talent pool also collects applications. No separate hiring contact verified."
     },
     {
       "company": "Qualcomm",
@@ -513,7 +543,7 @@
       "status": "hold",
       "stage": "On hold",
       "ref": "3099872",
-      "detail": "The application sign-in page is available. Internships and projects count toward the 0–2 year requirement. Only a third party mentions hybrid work and a 28 Dec cutoff. No employer confirmation of either, pay or fixed hours."
+      "detail": "Apply Now was visible late on 28 Dec. The role accepts 0–2 years, including internships and projects. The employer has yet to confirm hybrid work, pay, hours or the cutoff advertised by a third party."
     },
     {
       "company": "Fractal",
@@ -523,7 +553,7 @@
       "status": "hold",
       "stage": "On hold",
       "ref": "SR-15683",
-      "detail": "The AWS Lex role has an active application form. Two third-party sources describe office work. The employer has a hiring contact but has yet to establish hybrid eligibility. Pay and hours are unknown."
+      "detail": "Workday still offers Apply for the AWS Lex role. Two independent listings indicate office work, while the employer does not specify hybrid work. Confirmation is needed before any outreach."
     },
     {
       "company": "Shades of Web",
@@ -533,7 +563,7 @@
       "status": "hold",
       "stage": "On hold",
       "ref": "",
-      "detail": "A third party lists a hybrid graduate opening. The application link requires sign-in. The employer posting and a direct recruiting contact remain unverified."
+      "detail": "The listing describes a hybrid graduate opening in Pune. The application route requires sign-in. No direct employer posting or recruiting contact was verified."
     },
     {
       "company": "Cloudseed Technologies",
@@ -543,7 +573,7 @@
       "status": "hold",
       "stage": "On hold",
       "ref": "",
-      "detail": "On 28 Dec the separate inquiry form accepted verification but kept Submit disabled. No inquiry or application went through. Pay and hours remain unknown."
+      "detail": "The salary is undetermined. Earlier verification left Submit disabled, and a later challenge expired. The careers inquiry remains unsent. No application submitted."
     },
     {
       "company": "Ares Management",
@@ -553,18 +583,7 @@
       "status": "hold",
       "stage": "On hold",
       "ref": "R8709",
-      "detail": "Hybrid role with a manual application option and no fixed deadline listed. Check how internships count toward 1–2 years of experience. No verified hiring contact for eligibility, pay and hours."
-    },
-    {
-      "company": "VH Consulting India",
-      "title": "Associate Forward Deployed Engineer",
-      "location": "Mumbai",
-      "date": "26 Dec 2026",
-      "status": "hold",
-      "stage": "On hold",
-      "ref": "4506360177",
-      "detail": "The listing mentions both office and hybrid work. The application route now requires sign-in. Confirm the work arrangement and hands-on Claude requirement. No verified recruiting inbox.",
-      "listing": "4506360177"
+      "detail": "The hybrid position is listed in Workday with a 1–2 year requirement. The employer mentions internships and coursework without specifying whether they count toward the minimum. No verified recruiting contact for terms."
     },
     {
       "company": "OpenAI",
@@ -574,7 +593,7 @@
       "status": "hold",
       "stage": "On hold",
       "ref": "",
-      "detail": "The application remains open. Mumbai has three office days. Other locations differ across the listing. Early-career eligibility, compensation and fixed hours need confirmation. No separate hiring contact verified."
+      "detail": "The Mumbai option specifies three office days per week. The application form loads and states a limit on applications. Early-career eligibility, pay and fixed hours are unconfirmed. No verified hiring inbox."
     },
     {
       "company": "Trafigura",
@@ -584,7 +603,7 @@
       "status": "hold",
       "stage": "On hold",
       "ref": "R-019220",
-      "detail": "The application form remains available for the 0–2 year Data and AI role at BKC. The latest alert repeated this opening. Hybrid work, salary and hours are unconfirmed."
+      "detail": "The intake guide welcomes recent graduates and lists the Mumbai office. Neither the guide nor the job page establishes hybrid work. Pay and hours are unknown. The earlier alert was a duplicate."
     },
     {
       "company": "Vidura Consulting",
@@ -594,7 +613,7 @@
       "status": "hold",
       "stage": "On hold",
       "ref": "",
-      "detail": "All six application links still use the same address that rejected the inquiry. No other verified recruiting route found. No repeat message sent."
+      "detail": "All application routes still point to the address that rejected the inquiry. No alternate hiring contact verified on 28 Dec. No repeat message sent."
     },
     {
       "company": "Digitals AI",
@@ -604,7 +623,7 @@
       "status": "hold",
       "stage": "On hold",
       "ref": "",
-      "detail": "The hybrid graduate opening and application form are available. The form asks for expected salary. Employer pay and fixed hours remain unknown. No separate recruiting contact verified."
+      "detail": "The hybrid graduate form is active and asks for an expected annual salary. The employer gives no firm compensation or hours. No separate route for recruiting questions verified."
     }
   ],
   "issues": [
@@ -620,6 +639,11 @@
     }
   ],
   "reports": [
+    {
+      "title": "28 Dec 2026 · Late review of 13 held jobs",
+      "summary": "Two new inquiries went to SuperApp and Healthi. No new applications. Twelve previous holds remain. VH Consulting India was removed for pay and Pravāh was added, keeping the total at 13. Inquiries cover 42 openings at 35 employers. Of four previous applications, two remain active and two are closed.",
+      "detail": "Six earlier holds lack a verified hiring contact, three need employer confirmation of hybrid work and three have form or contact problems. No new job alert, decision, assessment, delivery failure or mandatory step was identified. The next conditional cutoff is MSD on 30 Dec, subject to eligibility, salary and fixed hours."
+    },
     {
       "title": "28 Dec 2026 · Follow-up on 14 held roles",
       "summary": "SriVoraTech moved to awaiting reply. Added one Winsen Labs and four Genpact listings. Three inquiries covered six roles. No new applications. Of four earlier submissions, two remain active and two are closed. Answers are pending for 40 roles at 33 employers.",
@@ -672,6 +696,10 @@
     }
   ],
   "screening": [
+    {
+      "title": "28 Dec 2026 · Pay and application checks",
+      "detail": "VH Consulting India listed ₹5–15 lakh for its Mumbai Associate Forward Deployed Engineer role. The range ends at the strict threshold. Zuroth closed the junior full-stack role. Doxel and R1 RCM returned missing pages. Wipro listed US locations, Scalric listed remote work, and Cornerstone specified office work. Mādavium and HBSPL advertised below target. Rover and Hooman Labs require at least three years. The additional Kwiko roles require skills still to be verified. The two new inquiries came from direct research."
+    },
     {
       "title": "28 Dec 2026 · Four Glassdoor alerts",
       "detail": "The Noida machine learning alert led to checks of four Genpact openings. The Bengaluru roles list day shifts. The Gurugram roles leave shifts open. None confirms compensation and fixed hours. The India forward deployment alert repeated Trafigura. The India machine learning and Bengaluru programmer analyst digests added no eligible role. Other listings had experience, work arrangement or pay conflicts."
