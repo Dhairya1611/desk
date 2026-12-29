@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "28 Dec 2026 · 11:39 PM IST",
+  "updated": "29 Dec 2026 · 1:45 PM IST",
   "roles": [
     {
       "company": "SpaceX",
@@ -46,6 +46,51 @@
       "ref": "200047330",
       "detail": "Microsoft declined the application on 25 Dec at 9:38 PM IST. The portal shows the inactive decision. No further action.",
       "independent": true
+    },
+    {
+      "company": "Cloudseed Technologies",
+      "title": "Generative AI Engineer",
+      "location": "Vijayapura",
+      "date": "29 Dec 2026",
+      "status": "ask",
+      "stage": "Acknowledged",
+      "ref": "",
+      "detail": "The careers form confirmed receipt of a pay, fixed hours and notice period inquiry on 29 Dec. The hybrid graduate posting lists salary as undetermined. Await the employer’s answer. No application submitted."
+    },
+    {
+      "company": "MaytrixTech",
+      "title": "Full Stack Developer",
+      "location": "India",
+      "date": "29 Dec 2026",
+      "status": "ask",
+      "stage": "Awaiting reply",
+      "ref": "",
+      "detail": "Hybrid full-time graduate role covering React, TypeScript, APIs and SQL. The role-specific application form opened. One joint inquiry covered eligibility, 30 days’ notice, annual pay and fixed hours for both openings. Await a reply.",
+      "joint": true
+    },
+    {
+      "company": "MaytrixTech",
+      "title": "AI / ML Engineer",
+      "location": "India",
+      "date": "29 Dec 2026",
+      "status": "ask",
+      "stage": "Awaiting reply",
+      "ref": "",
+      "detail": "Hybrid full-time graduate role covering Python, model evaluation and retrieval. The application form opened. The same inquiry as the Full Stack Developer role asked for separate answers on eligibility, notice, compensation and fixed hours.",
+      "joint": true
+    },
+    {
+      "company": "Byteridge",
+      "title": "Software Development Engineer - Freshers",
+      "location": "Hyderabad",
+      "date": "29 Dec 2026",
+      "status": "ask",
+      "stage": "Awaiting reply",
+      "ref": "BSPL-21577",
+      "detail": "Hybrid graduate opening with multiple technology tracks. Asked about full-stack or AI placement, eligibility, 30 days’ notice, compensation and fixed hours. Sign-in is required to apply.",
+      "deadline": "28 Feb 2027",
+      "dueNote": "The listing expires on 28 Feb 2027. The precise time and time zone are unspecified. Apply only after confirming the track, eligibility, pay and hours.",
+      "deadlineLabel": "Conditional cutoff"
     },
     {
       "company": "SuperApp",
@@ -456,16 +501,6 @@
       "listing": "4495179449"
     },
     {
-      "company": "GoSuper",
-      "title": "Junior Fullstack Developer",
-      "location": "Bengaluru",
-      "date": "25 Dec 2026",
-      "status": "ask",
-      "stage": "Auto-reply",
-      "ref": "",
-      "detail": "An automated response directed the question to another contact. A follow-up inquiry was sent. The application would lead to a personal screening. No test started or deadline received."
-    },
-    {
       "company": "Lyzr",
       "title": "Core Engineer, Platform",
       "location": "Bengaluru",
@@ -503,7 +538,7 @@
       "status": "hold",
       "stage": "On hold",
       "ref": "",
-      "detail": "Three full-time hybrid positions under one posting. The role involves travel on short notice. Pay is estimated and exact hours are unknown. The employer lists an application link, but its form fields did not load. No separate recruiting contact verified."
+      "detail": "The application form loaded on 29 Dec. The employer describes the salary as an estimate and expects short-notice travel. Eligibility, guaranteed compensation and fixed hours remain unconfirmed. No verified recruiting contact."
     },
     {
       "company": "Kwiko Technologies",
@@ -543,7 +578,7 @@
       "status": "hold",
       "stage": "On hold",
       "ref": "3099872",
-      "detail": "Apply Now was visible late on 28 Dec. The role accepts 0–2 years, including internships and projects. The employer has yet to confirm hybrid work, pay, hours or the cutoff advertised by a third party."
+      "detail": "Apply Now was still visible on 29 Dec after the unofficial cutoff. The role accepts 0–2 years including internships and projects. The employer has yet to confirm hybrid work, compensation and fixed hours."
     },
     {
       "company": "Fractal",
@@ -564,16 +599,6 @@
       "stage": "On hold",
       "ref": "",
       "detail": "The listing describes a hybrid graduate opening in Pune. The application route requires sign-in. No direct employer posting or recruiting contact was verified."
-    },
-    {
-      "company": "Cloudseed Technologies",
-      "title": "Generative AI Engineer",
-      "location": "Vijayapura",
-      "date": "26 Dec 2026",
-      "status": "hold",
-      "stage": "On hold",
-      "ref": "",
-      "detail": "The salary is undetermined. Earlier verification left Submit disabled, and a later challenge expired. The careers inquiry remains unsent. No application submitted."
     },
     {
       "company": "Ares Management",
@@ -613,7 +638,7 @@
       "status": "hold",
       "stage": "On hold",
       "ref": "",
-      "detail": "All application routes still point to the address that rejected the inquiry. No alternate hiring contact verified on 28 Dec. No repeat message sent."
+      "detail": "All six hiring links still use the failed address as of 29 Dec. No alternate recruiting contact verified. No resend."
     },
     {
       "company": "Digitals AI",
@@ -639,6 +664,11 @@
     }
   ],
   "reports": [
+    {
+      "title": "29 Dec 2026 · Daily search and mail review",
+      "summary": "No new applications. Four independent submissions remain tracked, two active and two declined. Cloudseed confirmed receipt of an inquiry. Two more inquiries covered three graduate openings at MaytrixTech and Byteridge. GoSuper was screened out for pay. There are 45 roles awaiting answers at 37 employers and 12 on hold.",
+      "detail": "All 13 previous holds were reviewed. Cloudseed moved to inquiries. The other 12 still need employer evidence or a verified hiring route. MSD remains conditional for 30 Dec, with no exact cutoff confirmed in IST. A saved-job reminder matched an existing submission. No new interview, test, application decision or delivery failure. The separate Microsoft recommendation remains unverified."
+    },
     {
       "title": "28 Dec 2026 · Late review of 13 held jobs",
       "summary": "Two new inquiries went to SuperApp and Healthi. No new applications. Twelve previous holds remain. VH Consulting India was removed for pay and Pravāh was added, keeping the total at 13. Inquiries cover 42 openings at 35 employers. Of four previous applications, two remain active and two are closed.",
@@ -696,6 +726,10 @@
     }
   ],
   "screening": [
+    {
+      "title": "29 Dec 2026 · Pay confirmed below target and eight alerts reviewed",
+      "detail": "GoSuper’s Junior Fullstack Developer role in Bengaluru offers ₹3–4 LPA, with a 9:30 AM–6:30 PM schedule including some Saturdays. No application or screening followed. Four Indeed alerts contained 46 entries before overlap. LinkedIn recommendations and Unstop were also reviewed. TeamViewer requires on-call support, AskGalore is on-site, and Optum, JFrog and Medidata require more experience. Clann Staffing’s advertised range did not establish hybrid eligibility or fixed hours. Delphi Consulting remains closed."
+    },
     {
       "title": "28 Dec 2026 · Pay and application checks",
       "detail": "VH Consulting India listed ₹5–15 lakh for its Mumbai Associate Forward Deployed Engineer role. The range ends at the strict threshold. Zuroth closed the junior full-stack role. Doxel and R1 RCM returned missing pages. Wipro listed US locations, Scalric listed remote work, and Cornerstone specified office work. Mādavium and HBSPL advertised below target. Rover and Hooman Labs require at least three years. The additional Kwiko roles require skills still to be verified. The two new inquiries came from direct research."
