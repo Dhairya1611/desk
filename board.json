@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "29 Dec 2026 · 1:45 PM IST",
+  "updated": "31 Dec 2026 · 11:26 PM IST",
   "roles": [
     {
       "company": "SpaceX",
@@ -394,19 +394,6 @@
       "detail": "Three days in the office per week. The employer asks for 1–3 years building production AI systems. Verify whether internship experience counts."
     },
     {
-      "company": "MSD",
-      "title": "Associate Specialist, Forward Deployment Engineer",
-      "location": "Hyderabad",
-      "date": "25 Dec 2026",
-      "status": "ask",
-      "stage": "Awaiting reply",
-      "ref": "R432138",
-      "detail": "Full-stack and AI work. Check whether internship experience counts toward the one-year requirement. Confirm compensation and hours before the conditional cutoff.",
-      "deadline": "30 Dec 2026",
-      "dueNote": "Apply by 30 Dec only if eligibility, pay and hours are confirmed. The employer ends applications the night before 31 Dec. The time zone is unspecified, so the exact IST cutoff is unknown.",
-      "deadlineLabel": "Conditional cutoff"
-    },
-    {
       "company": "Vodafone VOIS",
       "title": "Machine Learning Engineer, Generative AI & Agentic AI",
       "location": "Pune",
@@ -665,6 +652,11 @@
   ],
   "reports": [
     {
+      "title": "31 Dec 2026 · Mail and deadline review",
+      "summary": "MSD’s Hyderabad opening is no longer available. The inquiry ended without an application. Four submissions remain tracked, two active and two declined. There are 44 roles awaiting answers at 36 employers and 12 on hold.",
+      "detail": "No new application decision, interview, assessment, document request, delivery failure or mandatory deadline was found. A job platform promotion did not change the status of the existing SpaceX application."
+    },
+    {
       "title": "29 Dec 2026 · Daily search and mail review",
       "summary": "No new applications. Four independent submissions remain tracked, two active and two declined. Cloudseed confirmed receipt of an inquiry. Two more inquiries covered three graduate openings at MaytrixTech and Byteridge. GoSuper was screened out for pay. There are 45 roles awaiting answers at 37 employers and 12 on hold.",
       "detail": "All 13 previous holds were reviewed. Cloudseed moved to inquiries. The other 12 still need employer evidence or a verified hiring route. MSD remains conditional for 30 Dec, with no exact cutoff confirmed in IST. A saved-job reminder matched an existing submission. No new interview, test, application decision or delivery failure. The separate Microsoft recommendation remains unverified."
@@ -726,6 +718,10 @@
     }
   ],
   "screening": [
+    {
+      "title": "31 Dec 2026 · MSD opening closed",
+      "detail": "MSD closed the Associate Specialist, Forward Deployment Engineer opening in Hyderabad, R432138. The conditional application date was 30 Dec. Pay, fixed hours and internship credit were never confirmed. The 25 Dec inquiry was the only step taken. No application was submitted and no further action is needed."
+    },
     {
       "title": "29 Dec 2026 · Pay confirmed below target and eight alerts reviewed",
       "detail": "GoSuper’s Junior Fullstack Developer role in Bengaluru offers ₹3–4 LPA, with a 9:30 AM–6:30 PM schedule including some Saturdays. No application or screening followed. Four Indeed alerts contained 46 entries before overlap. LinkedIn recommendations and Unstop were also reviewed. TeamViewer requires on-call support, AskGalore is on-site, and Optum, JFrog and Medidata require more experience. Clann Staffing’s advertised range did not establish hybrid eligibility or fixed hours. Delphi Consulting remains closed."
