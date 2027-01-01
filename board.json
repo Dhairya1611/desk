@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "31 Dec 2026 · 11:26 PM IST",
+  "updated": "1 Jan 2027 · 12:32 PM IST",
   "roles": [
     {
       "company": "SpaceX",
@@ -46,6 +46,26 @@
       "ref": "200047330",
       "detail": "Microsoft declined the application on 25 Dec at 9:38 PM IST. The portal shows the inactive decision. No further action.",
       "independent": true
+    },
+    {
+      "company": "Unison Group",
+      "title": "Python React Fullstack Developer",
+      "location": "Chennai",
+      "date": "1 Jan 2027",
+      "status": "ask",
+      "stage": "Awaiting reply",
+      "ref": "12FFA455F9",
+      "detail": "Both the employer listing and the application say hybrid. The form offers a one-month notice option. Asked on 1 Jan about early-career eligibility, pay and fixed hours during production support. Delivery unconfirmed. Salary answers would be needed only if the role qualifies."
+    },
+    {
+      "company": "Good AI",
+      "title": "Forward Deployed Engineer",
+      "location": "Bengaluru",
+      "date": "1 Jan 2027",
+      "status": "ask",
+      "stage": "Awaiting reply",
+      "ref": "",
+      "detail": "Full-time hybrid opening for client-facing AI deployments. The employer lists a separate senior position. Asked about early-career pay, fixed daytime hours during deployments and a 30-day notice period on 1 Jan. Delivery unconfirmed."
     },
     {
       "company": "Cloudseed Technologies",
@@ -518,6 +538,16 @@
       "detail": "The careers form acknowledged the inquiry and indicated one business day for a response. The question concerns the full-time hybrid option."
     },
     {
+      "company": "MhyMatch",
+      "title": "Full Stack Engineer",
+      "location": "Delhi or Bengaluru",
+      "date": "1 Jan 2027",
+      "status": "hold",
+      "stage": "On hold",
+      "ref": "L8637Y5R",
+      "detail": "The adtech opening offers remote or hybrid work. The form opened on 1 Jan. No verified recruiting contact for questions. Pay, hours, office arrangement and early-career eligibility are unresolved. Check cloud and container experience before applying."
+    },
+    {
       "company": "Pravāh",
       "title": "Forward Deployed Engineer",
       "location": "Bengaluru",
@@ -525,7 +555,7 @@
       "status": "hold",
       "stage": "On hold",
       "ref": "",
-      "detail": "The application form loaded on 29 Dec. The employer describes the salary as an estimate and expects short-notice travel. Eligibility, guaranteed compensation and fixed hours remain unconfirmed. No verified recruiting contact."
+      "detail": "The role involves travel on short notice. On 1 Jan the application opened but compensation was still marked as an estimate. Fixed hours during travel and a verified recruiting contact remain unconfirmed."
     },
     {
       "company": "Kwiko Technologies",
@@ -535,7 +565,7 @@
       "status": "hold",
       "stage": "On hold",
       "ref": "",
-      "detail": "The Python role is still listed as hybrid and open to graduates. The shared form requires Google sign-in before it shows whether it accepts responses. No separate recruiting contact or confirmed terms."
+      "detail": "On 1 Jan Kwiko still listed this hybrid graduate role. The shared form previously required sign-in. No separate hiring address, pay or hours verified."
     },
     {
       "company": "Kwiko Technologies",
@@ -545,7 +575,7 @@
       "status": "hold",
       "stage": "On hold",
       "ref": "",
-      "detail": "The hybrid MERN role is open to graduates. It has the same sign-in step as the Python role. No independent hiring contact found to confirm pay and fixed hours."
+      "detail": "On 1 Jan the hybrid graduate listing remained available. The shared form previously required sign-in. No separate hiring address, pay or hours verified."
     },
     {
       "company": "Vaynex",
@@ -555,7 +585,7 @@
       "status": "hold",
       "stage": "On hold",
       "ref": "",
-      "detail": "The full-time role lists both remote and hybrid arrangements for 0–2 years. The form requests a phone number. The talent pool also collects applications. No separate hiring contact verified."
+      "detail": "On 1 Jan the role still listed remote or hybrid work. There was no separate hiring address for questions about office location, pay and hours."
     },
     {
       "company": "Qualcomm",
@@ -565,7 +595,7 @@
       "status": "hold",
       "stage": "On hold",
       "ref": "3099872",
-      "detail": "Apply Now was still visible on 29 Dec after the unofficial cutoff. The role accepts 0–2 years including internships and projects. The employer has yet to confirm hybrid work, compensation and fixed hours."
+      "detail": "On 1 Jan the employer still showed Apply Now. No employer confirmation of hybrid work, annual pay or hours."
     },
     {
       "company": "Fractal",
@@ -575,7 +605,7 @@
       "status": "hold",
       "stage": "On hold",
       "ref": "SR-15683",
-      "detail": "Workday still offers Apply for the AWS Lex role. Two independent listings indicate office work, while the employer does not specify hybrid work. Confirmation is needed before any outreach."
+      "detail": "On 1 Jan Workday still offered Apply. The employer has not confirmed hybrid work and other listings indicate office work."
     },
     {
       "company": "Shades of Web",
@@ -585,7 +615,7 @@
       "status": "hold",
       "stage": "On hold",
       "ref": "",
-      "detail": "The listing describes a hybrid graduate opening in Pune. The application route requires sign-in. No direct employer posting or recruiting contact was verified."
+      "detail": "On 1 Jan the third-party listing remained visible. The employer’s application route and a recruiting contact remain unverified."
     },
     {
       "company": "Ares Management",
@@ -595,7 +625,7 @@
       "status": "hold",
       "stage": "On hold",
       "ref": "R8709",
-      "detail": "The hybrid position is listed in Workday with a 1–2 year requirement. The employer mentions internships and coursework without specifying whether they count toward the minimum. No verified recruiting contact for terms."
+      "detail": "The hybrid role is in Mumbai. On 1 Jan Workday still listed one to two years of experience. It mentions internships without saying whether they count toward the minimum. No verified recruiting contact for this role."
     },
     {
       "company": "OpenAI",
@@ -605,7 +635,7 @@
       "status": "hold",
       "stage": "On hold",
       "ref": "",
-      "detail": "The Mumbai option specifies three office days per week. The application form loads and states a limit on applications. Early-career eligibility, pay and fixed hours are unconfirmed. No verified hiring inbox."
+      "detail": "The Mumbai option requires three office days each week. On 1 Jan the form was still open and stated an application limit. Pay, hours and early-career eligibility remain unconfirmed. No separate recruiting contact verified."
     },
     {
       "company": "Trafigura",
@@ -615,7 +645,7 @@
       "status": "hold",
       "stage": "On hold",
       "ref": "R-019220",
-      "detail": "The intake guide welcomes recent graduates and lists the Mumbai office. Neither the guide nor the job page establishes hybrid work. Pay and hours are unknown. The earlier alert was a duplicate."
+      "detail": "The intake guide welcomes recent graduates. On 1 Jan Workday still offered Apply for Mumbai. Neither the employer’s posting nor the intake guide confirmed hybrid work."
     },
     {
       "company": "Vidura Consulting",
@@ -625,7 +655,7 @@
       "status": "hold",
       "stage": "On hold",
       "ref": "",
-      "detail": "All six hiring links still use the failed address as of 29 Dec. No alternate recruiting contact verified. No resend."
+      "detail": "On 1 Jan every visible email link on the careers page still used the failed address. No verified alternative was found. No resend."
     },
     {
       "company": "Digitals AI",
@@ -635,7 +665,7 @@
       "status": "hold",
       "stage": "On hold",
       "ref": "",
-      "detail": "The hybrid graduate form is active and asks for an expected annual salary. The employer gives no firm compensation or hours. No separate route for recruiting questions verified."
+      "detail": "On 1 Jan the live hybrid application still asked for expected annual salary. The employer did not specify pay or hours. No separate hiring contact verified."
     }
   ],
   "issues": [
@@ -651,6 +681,11 @@
     }
   ],
   "reports": [
+    {
+      "title": "1 Jan 2027 · Daily search and alert review",
+      "summary": "Two new inquiries for Good AI and Unison Group. No new application met both the pay and fixed-hours requirements. Four prior applications remain tracked, two active and two declined. There are 46 inquiries by role across 38 employers and 13 roles on hold.",
+      "detail": "Rechecked all 12 earlier holds. Seven lack a separate recruiting contact, three lack employer confirmation of hybrid work, one has only a third-party listing and one has a failed hiring address. MhyMatch is the new hold. No new reply, decision, interview, assessment or delivery failure was found. No new mandatory deadline. The next conditional application date is 20 Jan for Genpact JR10040107, with no exact time specified."
+    },
     {
       "title": "31 Dec 2026 · Mail and deadline review",
       "summary": "MSD’s Hyderabad opening is no longer available. The inquiry ended without an application. Four submissions remain tracked, two active and two declined. There are 44 roles awaiting answers at 36 employers and 12 on hold.",
@@ -718,6 +753,10 @@
     }
   ],
   "screening": [
+    {
+      "title": "1 Jan 2027 · Alerts and employer checks",
+      "detail": "Reviewed six job alerts today and 26 from 29–31 Dec. Kyndryl and Optum required more experience. Rezifi and HBSPL fell below the pay threshold. Trizen wanted an immediate start. Visa REF091418W disappeared from the employer’s search after its 1 Jan cutoff was shown. The erpOI AI position was absent from the open roles list even though its form still loaded. The two new inquiries are awaiting answers. No submission was made."
+    },
     {
       "title": "31 Dec 2026 · MSD opening closed",
       "detail": "MSD closed the Associate Specialist, Forward Deployment Engineer opening in Hyderabad, R432138. The conditional application date was 30 Dec. Pay, fixed hours and internship credit were never confirmed. The 25 Dec inquiry was the only step taken. No application was submitted and no further action is needed."
