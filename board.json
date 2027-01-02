@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "1 Jan 2027 · 12:32 PM IST",
+  "updated": "2 Jan 2027 · 12:13 PM IST",
   "roles": [
     {
       "company": "SpaceX",
@@ -46,6 +46,16 @@
       "ref": "200047330",
       "detail": "Microsoft declined the application on 25 Dec at 9:38 PM IST. The portal shows the inactive decision. No further action.",
       "independent": true
+    },
+    {
+      "company": "Matainja Technologies",
+      "title": "Full Stack Developer",
+      "location": "Kolkata",
+      "date": "2 Jan 2027",
+      "status": "ask",
+      "stage": "Awaiting reply",
+      "ref": "",
+      "detail": "Hybrid position for 0–2 years of experience with four days in the office each week. Published office hours are 10 AM–7 PM. Asked on 2 Jan whether the engineering role offers a fixed 9 AM start, annual pay above ₹15 lakh and a 30-day notice period. Delivery unconfirmed."
     },
     {
       "company": "Unison Group",
@@ -682,6 +692,11 @@
   ],
   "reports": [
     {
+      "title": "2 Jan 2027 · Daily search and alert review",
+      "summary": "Reviewed 11 job alerts and all 13 holds. Sent one new inquiry to Matainja Technologies. No new opening had both pay and fixed hours confirmed. Four prior applications remain on record, two active and two declined. Inquiries now cover 47 roles at 39 employers.",
+      "detail": "Eight holds lack a verified recruiting channel for questions. Three lack employer confirmation of hybrid work. One has only a third-party listing and one still points to a failed address. No new reply, receipt, decision, interview, assessment, delivery failure or mandatory deadline surfaced. The next conditional application date is 20 Jan for Genpact JR10040107. No precise cutoff time was given."
+    },
+    {
       "title": "1 Jan 2027 · Daily search and alert review",
       "summary": "Two new inquiries for Good AI and Unison Group. No new application met both the pay and fixed-hours requirements. Four prior applications remain tracked, two active and two declined. There are 46 inquiries by role across 38 employers and 13 roles on hold.",
       "detail": "Rechecked all 12 earlier holds. Seven lack a separate recruiting contact, three lack employer confirmation of hybrid work, one has only a third-party listing and one has a failed hiring address. MhyMatch is the new hold. No new reply, decision, interview, assessment or delivery failure was found. No new mandatory deadline. The next conditional application date is 20 Jan for Genpact JR10040107, with no exact time specified."
@@ -753,6 +768,10 @@
     }
   ],
   "screening": [
+    {
+      "title": "2 Jan 2027 · Alerts and employer checks",
+      "detail": "Reviewed four Indeed alerts, four Glassdoor alerts and one each from Seagate, Unstop and LinkedIn. MHTECHIN, UBS, GSK Bengaluru and Kyndryl required three to eight years of experience. Rezifi fell below the pay threshold. NexDraco and Krazytech were remote. The Ontic listing was unavailable. LoopNow describes customer-driven schedules and pager duties. Leadtech did not confirm hybrid work. The Genpact listing matched an existing inquiry. Matainja’s Kolkata engineering hours and compensation remain open questions."
+    },
     {
       "title": "1 Jan 2027 · Alerts and employer checks",
       "detail": "Reviewed six job alerts today and 26 from 29–31 Dec. Kyndryl and Optum required more experience. Rezifi and HBSPL fell below the pay threshold. Trizen wanted an immediate start. Visa REF091418W disappeared from the employer’s search after its 1 Jan cutoff was shown. The erpOI AI position was absent from the open roles list even though its form still loaded. The two new inquiries are awaiting answers. No submission was made."
